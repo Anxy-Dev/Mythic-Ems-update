@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMS Treatment System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script> 
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://code.jquery.com/ui/1.13.1/jquery-ui.min.js"></script>
+</head>
+<body>
+    <div class="treatment-ui">
+        <div class="line-right">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="269" viewBox="0 0 36 269" fill="none">
+                <path d="M27.4835 269V263.023C27.4835 262.894 27.3733 262.771 27.1781 262.681L20.1972 259.477C19.7067 259.252 19.8236 258.864 20.4272 258.714L34.4639 255.216C35.3332 254.999 35.0933 254.378 34.1189 254.323L1.88042 252.496C0.745042 252.432 0.691292 251.657 1.81527 251.557L24.6341 249.53C25.5674 249.447 25.7536 248.849 24.911 248.641L15.8434 246.399C15.1046 246.217 15.1322 245.709 15.8898 245.545L30.4689 242.385C31.2781 242.21 31.2382 241.656 30.4057 241.507L15.8472 238.909C15.0855 238.773 14.9668 238.283 15.6434 238.068L27.0395 234.447C27.3169 234.359 27.4835 234.21 27.4835 234.051L27.4835 55.1307V34.9485C27.4835 34.7897 27.3169 34.6414 27.0395 34.5532L15.6434 30.9317C14.9668 30.7167 15.0855 30.2274 15.8472 30.0914L30.4057 27.4926C31.2382 27.344 31.2781 26.7905 30.4689 26.6151L15.8898 23.4549C15.1322 23.2906 15.1046 22.7832 15.8434 22.6006L24.911 20.3593C25.7536 20.1511 25.5674 19.5533 24.6341 19.4703L1.81527 17.443C0.691292 17.3432 0.745042 16.5683 1.88042 16.5039L34.1189 14.677C35.0933 14.6217 35.3332 14.0006 34.4639 13.784L20.4272 10.2862C19.8236 10.1358 19.7067 9.74817 20.1972 9.52305L27.1781 6.31861C27.3733 6.22903 27.4835 6.10553 27.4835 5.97649V-4.76837e-06" stroke="url(#paint0_linear)" stroke-opacity="0.22" stroke-width="2"/>
+                <defs>
+                    <linearGradient id="paint0_linear" x1="1" y1="134.5" x2="35" y2="134.5" gradientUnits="userSpaceOnUse">
+                        <stop offset="0.244792" stop-color="white"/>
+                        <stop offset="1" stop-color="white" stop-opacity="0"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+
+        <div class="line-left">
+            <div class="title">
+                <svg xmlns="http://www.w3.org/2000/svg" width="71" height="51" viewBox="0 0 71 51" fill="none">
+                    <path d="M18.9402 25.8379C17.8523 24.758 16.0951 24.7645 15.0153 25.8524C13.9355 26.9402 13.942 28.6975 15.0298 29.7773L19.3632 34.0787L23.2735 30.1393L18.9402 25.8379Z" fill="white"/>
+                    <path d="M27.1342 33.9714L23.2238 37.9108L27.5572 42.2122C28.645 43.2921 30.4022 43.2855 31.4821 42.1977C32.5619 41.1099 32.5554 39.3526 31.4675 38.2728L27.1342 33.9714Z" fill="white"/>
+                    <rect width="23.3129" height="5.55068" rx="2.77534" transform="matrix(-0.704484 0.70972 0.70972 0.704484 29.4513 23.758)" fill="white"/>
+                </svg>
+                <h1>Health Audit</h1>
+                <p>Emergency Medical Services</p>
+            </div>
+
+            <div class="item-list">
+                <div class="ic-title">
+                    <div class="dot"></div>
+                    <h2>Medical Supplies</h2>
+                    <p>Available healing items in your inventory</p>
+                    <div class="hr"></div>
+                </div>
+                <div class="ic-liste">
+                    </div>
+            </div>  
+
+            <div class="status-pulse">
+                <div class="status-pulse-up">
+                    <div class="anim">
+                        <svg viewBox="0 0 310 43" fill="none" overflow="auto" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0 26.5H7L9 23.5L10 26.5L13.5 1C13.5 15.3333 13.5 43.7 13.5 42.5C13.5 41.3 14.8333 29.3333 15.5 23.5L17.5 26.5H22" stroke="#60DBAE"/>
+                            <path d="M82.5 26.5H89.5L91.5 23.5L92.5 26.5L96 1C96 15.3333 96 43.7 96 42.5C96 41.3 97.3333 29.3333 98 23.5L100 26.5H104.5" stroke="#60DBAE"/>
+                        </svg>
+                    </div>
+                    <div class="duzcizgi" style="display:none;">
+                        <svg viewBox="0 0 310 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <line x1="0" y1="1.5" x2="310" y2="1.5" stroke="#DB5C69" stroke-width="2"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="status-pulse-down">
+                    <div class="circle">
+                        <svg class="cc" xmlns="http://www.w3.org/2000/svg" width="56" height="60" viewBox="0 0 56 60" fill="none">
+                            <path d="M26 2.31694C26 1.03733 27.0389 -0.00930494 28.3147 0.089421C32.7662 0.433894 37.0951 1.76867 40.9802 4.00783C45.5361 6.63354 49.3218 10.4106 51.9579 14.9605C54.594 19.5103 55.9879 24.6732 55.9999 29.9315C56.0119 35.1898 54.6416 40.359 52.0263 44.9208C49.411 49.4827 45.6426 53.277 41.0988 55.9235C36.5549 58.57 31.3953 59.9757 26.137 59.9997C20.8787 60.0237 15.7064 58.6652 11.1386 56.0603C7.24328 53.8389 3.90419 50.7777 1.35776 47.1102C0.627946 46.0592 1.00623 44.6338 2.11049 43.9873C3.21475 43.3407 4.62567 43.7192 5.37024 44.7599C7.49613 47.7312 10.2446 50.2161 13.4342 52.035C17.2964 54.2375 21.6698 55.3862 26.1158 55.3659C30.5619 55.3456 34.9246 54.157 38.7666 51.9193C42.6086 49.6816 45.7949 46.4733 48.0062 42.6161C50.2176 38.7589 51.3762 34.3882 51.3661 29.9421C51.3559 25.496 50.1773 21.1306 47.9484 17.2835C45.7195 13.4364 42.5185 10.2428 38.6663 8.02264C35.4851 6.18919 31.9521 5.07286 28.3138 4.73961C27.0395 4.62289 26 3.59654 26 2.31694Z" fill="#5EDCAF"/>
+                        </svg>
+                        <div class="icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="dead" style="display:none;">
+                            <i class="fas fa-skull-crossbones"></i>
+                        </div>
+                    </div>
+                    <div class="circle-ic">
+                        <h1>Patient Status</h1>
+                        <p class="patient-name">Unknown</p>
+                        <span class="patient-time">00:00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-health">
+                <div class="ic-title">
+                    <div class="dot"></div>
+                    <h2>Body Health</h2>
+                    <p>Patient's body part health status</p>
+                    <div class="hr"></div>
+                </div>
+                <div class="status-health-list">
+                    </div>
+            </div>  
+        </div>
+    </div>
+
+    <div class="treatment-ui-s">
+        <div class="right-top">
+            <div class="comb-list">
+                <div class="ic-title">
+                    <div class="dot"></div>
+                    <h2>Injuries Found</h2>
+                    <p>All wounds detected on patient</p>
+                    <div class="hr"></div>
+                </div>
+                <div class="com-ic-list">
+                    </div>
+            </div>  
+
+            <div class="rev-list" style="display:none;">
+                <div class="ic-title">
+                    <div class="dot"></div>
+                    <h2>Revive</h2>
+                    <p>Patient requires stabilization</p>
+                    <div class="hr"></div>
+                </div>
+                <div class="com-ic-listx">
+                    <button id="revive-btn">
+                        <i class="fas fa-hand-holding-medical"></i> STABILIZE PATIENT
+                    </button>
+                </div>
+            </div>  
+
+            <div class="avatar">
+                <div class="human_doc">
+                    <div class="g Chest_doc"></div>
+                    <div class="g Pelvis_doc"></div>
+                    <div class="g Head_doc"></div>
+                    <div class="g Neck_doc"></div>
+                    <div class="g LArm_doc"></div>
+                    <div class="g RArm_doc"></div>
+                    <div class="g LLeg_doc"></div>
+                    <div class="g RLeg_doc"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bone-list">
+        </div>
+
+    <style class="dynamic-style">
+        /* Dynamic theming goes here */
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>
